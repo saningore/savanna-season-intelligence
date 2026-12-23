@@ -1,0 +1,5 @@
+task,panel_rows,test_calendar_rows,train_rows,threshold_rows,selection_rows,valid_rows,test_rows
+rain_next_day,76704,13152,54786,4386,4380,8766,13146
+dry_spell_ahead,76704,13152,54786,4386,4380,8766,13092
+onset_within_14d,76704,13152,7423,604,697,1301,1732
+replant_risk,76704,13152,29257,2402,2280,4682,7223

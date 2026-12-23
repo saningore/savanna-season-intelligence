@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "A reproducible climate baseline for rainy-season onset and dry-spell risk in six northern Ghana communities"
+message: "If you use this analysis, please cite the manuscript and this software."
+authors:
+  - family-names: Aningore
+    given-names: Samuel Amidini
+    affiliation: Savannah Futures Institute
+    email: samuelamidini@gmail.com
+    orcid: "https://orcid.org/0009-0002-5511-7612"
+date-released: 2026-12-23
+license: MIT
+keywords:
+  - northern Ghana
+  - CHIRPS
+  - dry spell
+  - rainy-season onset
+  - forecast verification

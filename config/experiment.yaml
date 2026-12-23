@@ -1,0 +1,78 @@
+seed: 42
+climate_start: "1991-01-01"
+climate_end: "2025-12-31"
+timezone: Africa/Accra
+rain_day_mm: 1.0
+farmer_rain_day_mm: 0.0
+
+onset:
+  search_start: "03-01"
+  search_end: "07-15"
+  wet_window_days: 3
+  wet_window_mm: 20.0
+  false_start_horizon_days: 30
+  false_start_dry_days: 7
+
+cessation:
+  search_start: "09-01"
+  dry_spell_days: 15
+
+dry_spell:
+  min_length_days: 5
+  horizon_days: 10
+
+planting:
+  days_after_onset: 21
+
+splits:
+  climate_train_end_year: 2015
+  climate_threshold_end_year: 2017
+  climate_valid_end_year: 2019
+  climate_test_end_year: 2025
+
+communities:
+  - id: nakpanzoo
+    name: Nakpanzoo
+    region_id: 2
+    latitude: 9.76
+    longitude: -0.79
+  - id: yapalsi
+    name: Yapalsi
+    region_id: 3
+    latitude: 9.72
+    longitude: -0.76
+  - id: gbulung
+    name: Gbulung
+    region_id: 4
+    latitude: 9.51
+    longitude: -1.02
+  - id: gushie
+    name: Gushie
+    region_id: 6
+    latitude: 9.81
+    longitude: -0.86
+  - id: diare
+    name: Diare
+    region_id: 7
+    latitude: 9.87
+    longitude: -0.87
+  - id: nabogu
+    name: Nabogu
+    region_id: 8
+    latitude: 9.74
+    longitude: -0.82
+
+sources:
+  fourtu:
+    doi: "10.4121/e9746810-a395-4e23-bccd-c4cd7d0e4459.v2"
+    url: "https://data.4tu.nl/ndownloader/items/e9746810-a395-4e23-bccd-c4cd7d0e4459/versions/2"
+    licence: "CC BY-NC 4.0"
+  open_meteo:
+    url: "https://archive-api.open-meteo.com/v1/archive"
+    model: era5
+  wur_chirps:
+    url: "https://agera5.containers.wur.nl/api/v1/get_agera5_chirps"
+  nasa_power:
+    url: "https://power.larc.nasa.gov/api/temporal/daily/point"
+  chirps_cog:
+    url_template: "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/sat/cogs/{year}/chirps-v3.0.sat.{year}.{month}.{day}.cog"

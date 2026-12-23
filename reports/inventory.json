@@ -1,0 +1,19 @@
+{
+  "climate_rows": 76704,
+  "climate_communities": [
+    "diare",
+    "gbulung",
+    "gushie",
+    "nabogu",
+    "nakpanzoo",
+    "yapalsi"
+  ],
+  "climate_start": "1991-01-01",
+  "climate_end": "2025-12-31",
+  "hybrid_rows": 108,
+  "hybrid_2020": 92,
+  "hybrid_2022": 16,
+  "hybrid_rain_days": 34,
+  "onset_community_seasons": 210,
+  "median_onset_doy": 107.5
+}
