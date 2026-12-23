@@ -304,7 +304,7 @@ For these six northern Ghana communities, a year-blocked climate model improves 
 
 CHIRPS is described by Funk et al. [6]. The point series used here came from the Wageningen AgERA5 and CHIRPS API. ERA5 is described by Hersbach et al. [7] and was downloaded through the Open-Meteo historical archive [9]. NASA POWER records came from the POWER Daily API, version v2.10.6, and were obtained from the NASA Langley Research Center POWER project [8]. AgERA5 is the Copernicus dataset described by Boogaard et al. [17]; those fields were stored and were not used as model features. Community records are Sutanto and Bosdijk [2], DOI 10.4121/e9746810-a395-4e23-bccd-c4cd7d0e4459.v2, CC BY-NC 4.0. The raw archive contains names and phone numbers. Those fields are not in the processed tables and must not be republished.
 
-The commands that rebuild the scores are `python scripts/download_all.py` and `python scripts/run_pipeline.py`. The threshold-range sensitivity is rebuilt with `python scripts/run_threshold_sensitivity.py`. Analysis code is released under the MIT licence at https://github.com/saningore/savanna-season-intelligence and archived at DOI 10.5281/zenodo.25562412. Community data remain under CC BY-NC 4.0 and are not relicensed. The author's ORCID is 0009-0002-5511-7612.
+The commands that rebuild the scores are `python scripts/download_all.py` and `python scripts/run_pipeline.py`. The threshold-range sensitivity is rebuilt with `python scripts/run_threshold_sensitivity.py`. Analysis code is released under the MIT licence at https://github.com/saningore/savanna-season-intelligence and archived at DOI 10.5281/zenodo.25562536 for release `v1.0.3`. The DOI for all versions is 10.5281/zenodo.25561903. Community data remain under CC BY-NC 4.0 and are not relicensed. The author's ORCID is 0009-0002-5511-7612.
 
 ## 11. Ethics statement
 
@@ -330,7 +330,8 @@ Competing interests: The author declares no competing interests.
 - Code licence: MIT
 - ORCID: 0009-0002-5511-7612
 - Public repository: https://github.com/saningore/savanna-season-intelligence
-- Archive DOI: 10.5281/zenodo.25562412
+- Archive DOI: 10.5281/zenodo.25562536
+- All-versions DOI: 10.5281/zenodo.25561903
 
 ## References
 

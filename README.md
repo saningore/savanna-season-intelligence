@@ -39,4 +39,6 @@ Analysis code is released under the MIT licence in `LICENSE`. The 4TU community 
 
 Public repository: https://github.com/saningore/savanna-season-intelligence
 
-Archive DOI for release `v1.0.2`: [10.5281/zenodo.25562412](https://doi.org/10.5281/zenodo.25562412)
+Archive DOI for release `v1.0.3`: [10.5281/zenodo.25562536](https://doi.org/10.5281/zenodo.25562536)
+
+All-versions DOI: [10.5281/zenodo.25561903](https://doi.org/10.5281/zenodo.25561903)

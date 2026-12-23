@@ -10,7 +10,11 @@ authors:
 date-released: 2026-12-23
 license: MIT
 repository-code: "https://github.com/saningore/savanna-season-intelligence"
-doi: "10.5281/zenodo.25562412"
+doi: "10.5281/zenodo.25562536"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25561903"
+    description: "Concept DOI for all versions"
 keywords:
   - northern Ghana
   - CHIRPS
