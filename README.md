@@ -37,4 +37,6 @@ python scripts/run_pipeline.py
 
 Analysis code is released under the MIT licence in `LICENSE`. The 4TU community data remain under CC BY-NC 4.0 and must be cited as Sutanto and Bosdijk (2025), DOI 10.4121/e9746810-a395-4e23-bccd-c4cd7d0e4459.v2. Do not republish names or phone numbers from the raw archive. Climate products remain under the licences of CHIRPS, ERA5, AgERA5, NASA POWER, and Open-Meteo.
 
-A public repository URL and archive DOI are still required before journal submission. They are not recorded here.
+Public repository: https://github.com/saningore/savanna-season-intelligence
+
+Archive DOI for release `v1.0.0`: [10.5281/zenodo.25561904](https://doi.org/10.5281/zenodo.25561904)

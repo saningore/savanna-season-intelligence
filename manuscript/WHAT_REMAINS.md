@@ -2,11 +2,11 @@
 
 This revised package has not been submitted or published. It is not ready to submit.
 
-1. Create a public code repository and a Zenodo archive for the code and processed tables. No public URL is recorded in this project. The manuscript and cover letter still show [PUBLIC CODE REPOSITORY URL].
-2. Deposit that archive on Zenodo and record the DOI. The title claims a reproducible baseline, so the DOI is required for review.
-3. ORCID 0009-0002-5511-7612 is now recorded in the manuscript, cover letter, and `CITATION.cff`.
+1. The public code repository is https://github.com/saningore/savanna-season-intelligence. Local manuscript files now cite that URL and DOI 10.5281/zenodo.25561904. Those local updates are not yet on GitHub.
+2. Zenodo archived GitHub release `v1.0.0` as DOI 10.5281/zenodo.25561904. That release is the first commit. The archived manuscript still contains the placeholder `[PUBLIC CODE REPOSITORY URL]`. Push the revised files, publish a new release such as `v1.0.1`, and record the new version DOI before submission.
+3. ORCID 0009-0002-5511-7612 is recorded in the manuscript, cover letter, and `CITATION.cff`.
 4. Ask one statistics or machine-learning reviewer and one domain reviewer to read the revised scores before submission.
-5. Create or sign in to the Environmental Research Letters submission account only after those items are done.
-6. Do not submit this draft while the repository URL is missing.
+5. Create or sign in to the Environmental Research Letters submission account only after the archive matches the revised manuscript.
+6. Do not submit this draft while the public GitHub copy and the Zenodo archive still contain the first-commit placeholder text.
 
-The analysis code now has an MIT licence in `LICENSE`. Community data remain CC BY-NC 4.0.
+The analysis code has an MIT licence in `LICENSE`. Community data remain CC BY-NC 4.0.
