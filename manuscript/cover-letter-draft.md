@@ -1,6 +1,6 @@
 # Cover letter draft
 
-**Status.** Not ready to send. This letter has not been sent. No editor name is used. The archived GitHub release `v1.0.0` still contains the first public commit, which does not match the revised manuscript.
+**Status.** Not ready to send. This letter has not been sent. No editor name is used. DOI 10.5281/zenodo.25562412 archives release `v1.0.2`. The archived manuscript still cites the earlier DOI 10.5281/zenodo.25561904.
 
 23 December 2026
 
@@ -17,7 +17,7 @@ The claim is limited to a retrospective climate baseline for these six communiti
 
 The work is original, has not been published, and is not under consideration elsewhere. Samuel Amidini Aningore is the corresponding author (ORCID 0009-0002-5511-7612). This work received no external funding. The author declares no competing interests.
 
-The analysis code is available at https://github.com/saningore/savanna-season-intelligence and is archived at DOI 10.5281/zenodo.25561904.
+The analysis code is available at https://github.com/saningore/savanna-season-intelligence and is archived at DOI 10.5281/zenodo.25562412.
 
 Yours sincerely,
 
